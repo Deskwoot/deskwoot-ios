@@ -1,0 +1,58 @@
+# After the team resolved the conversation: rate it, mail the transcript,
+# start a new conversation. Before the run: resolve the visitor's newest
+# conversation in the dashboard, with the inbox's CSAT rating and its
+# "Copy of the chat on request" on.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.conversationRow"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: 00-start-with-conversations
+- tapOn:
+    id: "deskwoot.conversationRow"
+    index: 0
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.csat.rating.4"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.csat.rating.4"
+- takeScreenshot: 01-rated
+- tapOn:
+    id: "deskwoot.csat.feedback"
+- inputText: "Quick and friendly, thanks!"
+- takeScreenshot: 02-feedback
+- tapOn:
+    id: "deskwoot.csat.submit"
+- extendedWaitUntil:
+    notVisible:
+      id: "deskwoot.csat.submit"
+    timeout: 10000
+- takeScreenshot: 03-thanks
+- tapOn:
+    id: "deskwoot.transcript.send"
+- waitForAnimationToEnd
+- takeScreenshot: 04-transcript
+# When the server has no email for the visitor, the field asks for one and
+# takes the focus; a tap on the thread puts the keyboard away.
+- tapOn:
+    id: "deskwoot.thread.list"
+- waitForAnimationToEnd
+- tapOn:
+    id: "deskwoot.startNewConversation"
+# The new conversation: the composer, or first the email step when the
+# server keeps no email for this visitor.
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field|deskwoot.gate.email"
+    timeout: 10000
+- takeScreenshot: 05-new-conversation

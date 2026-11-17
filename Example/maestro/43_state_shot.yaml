@@ -1,0 +1,24 @@
+# One state of the chat for a screenshot (queue, waiting, a file, an
+# article card, a rating style), prepared on the server before the run;
+# this flow opens the identified user's conversation and shoots it.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.thread"
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "${EXPECT}"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: ${NAME}

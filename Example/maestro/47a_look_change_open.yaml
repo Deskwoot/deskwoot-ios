@@ -1,0 +1,25 @@
+# A change of the inbox's look while the messenger is open, part 1: the
+# identified user's conversation with a draft. The inbox's look is changed
+# on the server before part 2.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Draft through the new look"
+- tapOn:
+    id: "deskwoot.header.title"
+- waitForAnimationToEnd
+- takeScreenshot: look-before

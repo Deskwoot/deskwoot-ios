@@ -1,0 +1,64 @@
+# A new visitor answers the inbox's pre chat form. Before the run: set the
+# inbox's "What does the chat ask before someone writes?" to "A short form".
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.start.writeToUs"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.start.writeToUs"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.gate.input.name"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: 01-form
+- scrollUntilVisible:
+    element:
+      id: "deskwoot.gate.submit"
+    direction: DOWN
+- tapOn:
+    id: "deskwoot.gate.submit"
+- takeScreenshot: 02-errors
+- tapOn:
+    id: "deskwoot.gate.input.name"
+- inputText: "Anna Weber"
+- tapOn:
+    id: "deskwoot.gate.input.email"
+- inputText: ${DW_EMAIL}
+- tapOn:
+    id: "deskwoot.gate.input.topic"
+- tapOn: "Order"
+- scrollUntilVisible:
+    element:
+      id: "deskwoot.gate.input.details"
+    direction: DOWN
+- tapOn:
+    id: "deskwoot.gate.input.details"
+- inputText: "My parcel has not arrived yet."
+- takeScreenshot: 03-filled
+# Drag the form down: the keyboard goes, the button shows.
+- swipe:
+    start: "50%, 40%"
+    end: "50%, 85%"
+    duration: 500
+- scrollUntilVisible:
+    element:
+      id: "deskwoot.gate.submit"
+    direction: DOWN
+- tapOn:
+    id: "deskwoot.gate.submit"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 10000
+- takeScreenshot: 04-thread

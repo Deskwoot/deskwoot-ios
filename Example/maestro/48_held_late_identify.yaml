@@ -1,0 +1,41 @@
+# A held message and a late identify: a new visitor writes in Direkt's chat,
+# the email step shows, and the app signs a user in a moment later. The
+# step goes away by itself and the held message is sent as that user's,
+# never lost. Needs the inbox set to Direkt with the email step on.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_LATE_USER: ios_late_48
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWOpen: start
+      DWLateUser: ${DW_LATE_USER}
+      DWIdentifyAfter: 25
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Can I add tea?"
+- tapOn:
+    id: "deskwoot.composer.send"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.gate.email"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: held-email-step
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.message.visitor"
+    timeout: 45000
+- assertVisible: "Can I add tea?"
+- assertNotVisible:
+    id: "deskwoot.gate.email"
+- waitForAnimationToEnd
+- takeScreenshot: held-sent-after-identify

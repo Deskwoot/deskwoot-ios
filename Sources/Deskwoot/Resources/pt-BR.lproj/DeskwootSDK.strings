@@ -1,0 +1,59 @@
+/* Texts of the native SDK that the web messenger has no key for. Keep every language in step: en, de, es, fr, pt-BR, ar, hi, it, ja, zh-Hans. */
+/* No text here addresses the visitor, so German needs no Sie table. */
+
+/* A visitor's message that did not go out, under its bubble */
+"notSent" = "Não enviada";
+/* Removes a message that was not sent */
+"discardMessage" = "Excluir";
+/* Copies a message's text (long press menu) */
+"copyText" = "Copiar";
+/* Attachment menu: pick from the photo library */
+"attachPhotoLibrary" = "Fotos";
+/* Attachment menu: take a photo */
+"attachCamera" = "Câmera";
+/* Attachment menu: pick a file */
+"attachFiles" = "Escolher arquivo";
+/* Image viewer: share the image */
+"share" = "Compartilhar";
+/* A quiet line while the device is offline; the chat recovers by itself */
+"noConnection" = "Sem conexão. Tentando novamente…";
+/* VoiceOver: a message on its way */
+"sendingMessage" = "Enviando";
+/* VoiceOver: an image without a file name */
+"imageLabel" = "Imagem";
+/* VoiceOver: the typing indicator; args: %1$@ = name */
+"isTyping" = "%1$@ está digitando";
+/* VoiceOver announcement of a new message; args: %1$@ = name, %2$@ = text */
+"announceMessage" = "%1$@: %2$@";
+/* The brand name in Powered by Deskwoot; never translated */
+"deskwoot" = "Deskwoot";
+/* A message the server would refuse as too long; the text stays in the field */
+"messageTooLong" = "Esta mensagem é longa demais para ser enviada.";
+/* The messenger cannot load: the inbox does not exist or its chat is off */
+"chatUnavailable" = "Este chat não está disponível no momento.";
+/* The messenger cannot load: the app's signed in user could not be verified */
+"identityCheckFailed" = "Não foi possível confirmar a conta.";
+/* The messenger cannot load: the server answered with an error */
+"serverError" = "Algo deu errado do nosso lado.";
+/* VoiceOver: unread replies, plural form zero: the count is 0 (Arabic); args: %1$@ = count */
+"unreadCountZero" = "%1$@ novas mensagens";
+/* VoiceOver: unread replies, plural form one: the language's one form (1; in French, Portuguese and Hindi also 0); args: %1$@ = count */
+"unreadCountOne" = "%1$@ nova mensagem";
+/* VoiceOver: unread replies, plural form two: the count is 2 (Arabic); args: %1$@ = count */
+"unreadCountTwo" = "%1$@ novas mensagens";
+/* VoiceOver: unread replies, plural form few: 3 to 10, and every count ending in 03 to 10 (Arabic); args: %1$@ = count */
+"unreadCountFew" = "%1$@ novas mensagens";
+/* VoiceOver: unread replies, plural form many: 11 to 99, and every count ending in 11 to 99 (Arabic); exact millions (Spanish, French, Portuguese, Italian); args: %1$@ = count */
+"unreadCountMany" = "%1$@ novas mensagens";
+/* VoiceOver: unread replies, plural form other: every other count; args: %1$@ = count */
+"unreadCountOther" = "%1$@ novas mensagens";
+/* A visitor's message was refused: too many messages in a short time */
+"sendRateLimited" = "Muitas mensagens em pouco tempo. Em instantes será possível tentar de novo.";
+/* Refused: too many new conversations at once */
+"sendNewConversationLimit" = "Muitas conversas novas neste momento. Mais tarde voltará a funcionar.";
+/* Refused: the inbox takes no new conversations this month */
+"sendMonthlyLimit" = "Este chat não pode iniciar novas conversas no momento.";
+/* Refused: the conversation is resolved */
+"sendConversationResolved" = "Esta conversa foi encerrada e não aceita mais mensagens.";
+/* The in app card under a reply: who wrote it and how long ago; args: %1$@ = name, %2$@ = age */
+"cardMeta" = "%1$@ • %2$@";

@@ -1,0 +1,36 @@
+# The visitor sends a photo from the library into the running conversation.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.attach"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.attach"
+- waitForAnimationToEnd
+- takeScreenshot: 01-menu
+- tapOn: "Photo Library"
+# The system's picker runs in its own process and takes a moment.
+- extendedWaitUntil:
+    visible: "Photos|Fotos|Collections|Sammlungen"
+    timeout: 15000
+- takeScreenshot: 02-picker
+- tapOn:
+    point: "16%, 25%"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.attachment.image"
+    timeout: 15000
+- takeScreenshot: 03-uploading
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: 04-sent

@@ -1,0 +1,71 @@
+# The visitor ends a conversation, starts new ones and finds them all in
+# "Your conversations".
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.endConversation"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.endConversation"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.startNewConversation"
+    timeout: 10000
+- takeScreenshot: 01-ended
+- tapOn:
+    id: "deskwoot.startNewConversation"
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Can I change my subscription?"
+- tapOn:
+    id: "deskwoot.composer.send"
+# The keyboard stays up after a send and covers "End
+# conversation"; a tap on the thread puts it away.
+- tapOn:
+    id: "deskwoot.thread.list"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.endConversation"
+    timeout: 15000
+- tapOn:
+    id: "deskwoot.endConversation"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.startNewConversation"
+    timeout: 10000
+- tapOn:
+    id: "deskwoot.startNewConversation"
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Do you sell gift cards?"
+- tapOn:
+    id: "deskwoot.composer.send"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.message.visitor"
+    timeout: 10000
+- tapOn:
+    id: "deskwoot.back"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.start.seeAll"
+    timeout: 15000
+- takeScreenshot: 02-start-see-all
+- tapOn:
+    id: "deskwoot.start.seeAll"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.list.newConversation"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: 03-list

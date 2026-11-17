@@ -1,0 +1,59 @@
+/* Texts of the native SDK that the web messenger has no key for. Keep every language in step: en, de, es, fr, pt-BR, ar, hi, it, ja, zh-Hans. */
+/* No text here addresses the visitor, so German needs no Sie table. */
+
+/* A visitor's message that did not go out, under its bubble */
+"notSent" = "未发送";
+/* Removes a message that was not sent */
+"discardMessage" = "删除";
+/* Copies a message's text (long press menu) */
+"copyText" = "复制";
+/* Attachment menu: pick from the photo library */
+"attachPhotoLibrary" = "照片图库";
+/* Attachment menu: take a photo */
+"attachCamera" = "相机";
+/* Attachment menu: pick a file */
+"attachFiles" = "选取文件";
+/* Image viewer: share the image */
+"share" = "共享";
+/* A quiet line while the device is offline; the chat recovers by itself */
+"noConnection" = "无网络连接。正在重试…";
+/* VoiceOver: a message on its way */
+"sendingMessage" = "正在发送";
+/* VoiceOver: an image without a file name */
+"imageLabel" = "图片";
+/* VoiceOver: the typing indicator; args: %1$@ = name */
+"isTyping" = "%1$@ 正在输入";
+/* VoiceOver announcement of a new message; args: %1$@ = name, %2$@ = text */
+"announceMessage" = "%1$@：%2$@";
+/* The brand name in Powered by Deskwoot; never translated */
+"deskwoot" = "Deskwoot";
+/* A message the server would refuse as too long; the text stays in the field */
+"messageTooLong" = "此消息过长，无法发送。";
+/* The messenger cannot load: the inbox does not exist or its chat is off */
+"chatUnavailable" = "此聊天目前不可用。";
+/* The messenger cannot load: the app's signed in user could not be verified */
+"identityCheckFailed" = "无法确认该账户。";
+/* The messenger cannot load: the server answered with an error */
+"serverError" = "我们这边出了点问题。";
+/* VoiceOver: unread replies, plural form zero: the count is 0 (Arabic); args: %1$@ = count */
+"unreadCountZero" = "%1$@ 条新消息";
+/* VoiceOver: unread replies, plural form one: the language's one form (1; in French, Portuguese and Hindi also 0); args: %1$@ = count */
+"unreadCountOne" = "%1$@ 条新消息";
+/* VoiceOver: unread replies, plural form two: the count is 2 (Arabic); args: %1$@ = count */
+"unreadCountTwo" = "%1$@ 条新消息";
+/* VoiceOver: unread replies, plural form few: 3 to 10, and every count ending in 03 to 10 (Arabic); args: %1$@ = count */
+"unreadCountFew" = "%1$@ 条新消息";
+/* VoiceOver: unread replies, plural form many: 11 to 99, and every count ending in 11 to 99 (Arabic); exact millions (Spanish, French, Portuguese, Italian); args: %1$@ = count */
+"unreadCountMany" = "%1$@ 条新消息";
+/* VoiceOver: unread replies, plural form other: every other count; args: %1$@ = count */
+"unreadCountOther" = "%1$@ 条新消息";
+/* A visitor's message was refused: too many messages in a short time */
+"sendRateLimited" = "短时间内消息过多。稍后即可重试。";
+/* Refused: too many new conversations at once */
+"sendNewConversationLimit" = "目前新会话过多。稍后即可恢复。";
+/* Refused: the inbox takes no new conversations this month */
+"sendMonthlyLimit" = "此聊天目前无法开始新的会话。";
+/* Refused: the conversation is resolved */
+"sendConversationResolved" = "此会话已结束，不再接收消息。";
+/* The in app card under a reply: who wrote it and how long ago; args: %1$@ = name, %2$@ = age */
+"cardMeta" = "%1$@ • %2$@";

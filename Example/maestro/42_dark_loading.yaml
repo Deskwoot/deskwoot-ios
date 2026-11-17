@@ -1,0 +1,23 @@
+# The first open in a dark app. A private address that
+# never answers keeps the messenger loading: dark like the app, with close;
+# then the failure, dark too. Needs the simulator in dark appearance.
+appId: com.deskwoot.example
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: "http://10.255.255.1:3077"
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.close"
+    timeout: 10000
+- takeScreenshot: loading-in-a-dark-app
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.retry"
+    timeout: 150000
+- takeScreenshot: failure-in-a-dark-app
+- tapOn:
+    id: "deskwoot.close"

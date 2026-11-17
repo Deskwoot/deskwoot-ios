@@ -1,0 +1,52 @@
+# A new visitor writes their first message: start page, email step, thread.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.start.writeToUs"
+    timeout: 20000
+- takeScreenshot: 01-start
+- tapOn:
+    id: "deskwoot.start.writeToUs"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.gate.email"
+    timeout: 10000
+- takeScreenshot: 02-email-step
+- tapOn:
+    id: "deskwoot.gate.submit"
+- takeScreenshot: 03-email-error
+- tapOn:
+    id: "deskwoot.gate.email"
+- inputText: ${DW_EMAIL}
+- tapOn:
+    id: "deskwoot.gate.submit"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 10000
+- takeScreenshot: 04-thread-empty
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Hi, do you ship to Austria?"
+- takeScreenshot: 05-typed
+- tapOn:
+    id: "deskwoot.composer.send"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.message.visitor"
+    timeout: 10000
+- takeScreenshot: 06-sent
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.message.incoming"
+    timeout: 45000
+- takeScreenshot: 07-reply

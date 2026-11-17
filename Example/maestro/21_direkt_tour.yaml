@@ -1,0 +1,90 @@
+# Direkt (design 2.10.13, 2.15, 2.18): the chat as the start with the
+# business in its header, the conversations and the help as sheets over
+# it, a new chat with the greeting block and the open conversation banner,
+# the article tray while typing, a collection and an article in the sheet,
+# and a question about that article.
+# Needs the inbox set to Direkt.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.direkt.conversations"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: d01-chat
+- tapOn:
+    id: "deskwoot.direkt.conversations"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.list.newConversation"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d02-conversations-sheet
+- tapOn:
+    id: "deskwoot.list.newConversation"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.direkt.greeting"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d03-new-chat
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "When does my delivery arrive"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.direkt.tray"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d04-tray
+- tapOn: "Write your question.*|When does my delivery arrive"
+- tapOn:
+    id: "deskwoot.direkt.help"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.collection"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d05-help-sheet
+- tapOn:
+    id: "deskwoot.help.collection"
+    index: 0
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.article"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d06-collection-sheet
+- tapOn:
+    id: "deskwoot.help.article"
+    index: 0
+- extendedWaitUntil:
+    visible: "Orders placed before 2 pm.*"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: d07-article-sheet
+# A question about the article carries it: its card waits above the field
+# until the message goes or its x takes it off.
+- tapOn:
+    id: "deskwoot.ask"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.article"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: d08-article-question
+- tapOn:
+    id: "deskwoot.composer.removeArticle"
+- extendedWaitUntil:
+    notVisible:
+      id: "deskwoot.composer.article"
+    timeout: 5000

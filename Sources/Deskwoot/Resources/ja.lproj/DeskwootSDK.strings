@@ -1,0 +1,59 @@
+/* Texts of the native SDK that the web messenger has no key for. Keep every language in step: en, de, es, fr, pt-BR, ar, hi, it, ja, zh-Hans. */
+/* No text here addresses the visitor, so German needs no Sie table. */
+
+/* A visitor's message that did not go out, under its bubble */
+"notSent" = "未送信";
+/* Removes a message that was not sent */
+"discardMessage" = "削除";
+/* Copies a message's text (long press menu) */
+"copyText" = "コピー";
+/* Attachment menu: pick from the photo library */
+"attachPhotoLibrary" = "写真ライブラリ";
+/* Attachment menu: take a photo */
+"attachCamera" = "カメラ";
+/* Attachment menu: pick a file */
+"attachFiles" = "ファイルを選択";
+/* Image viewer: share the image */
+"share" = "共有";
+/* A quiet line while the device is offline; the chat recovers by itself */
+"noConnection" = "接続がありません。再試行しています…";
+/* VoiceOver: a message on its way */
+"sendingMessage" = "送信中";
+/* VoiceOver: an image without a file name */
+"imageLabel" = "画像";
+/* VoiceOver: the typing indicator; args: %1$@ = name */
+"isTyping" = "%1$@が入力中";
+/* VoiceOver announcement of a new message; args: %1$@ = name, %2$@ = text */
+"announceMessage" = "%1$@：%2$@";
+/* The brand name in Powered by Deskwoot; never translated */
+"deskwoot" = "Deskwoot";
+/* A message the server would refuse as too long; the text stays in the field */
+"messageTooLong" = "このメッセージは長すぎるため送信できません。";
+/* The messenger cannot load: the inbox does not exist or its chat is off */
+"chatUnavailable" = "このチャットは現在利用できません。";
+/* The messenger cannot load: the app's signed in user could not be verified */
+"identityCheckFailed" = "アカウントを確認できませんでした。";
+/* The messenger cannot load: the server answered with an error */
+"serverError" = "こちら側で問題が発生しました。";
+/* VoiceOver: unread replies, plural form zero: the count is 0 (Arabic); args: %1$@ = count */
+"unreadCountZero" = "新着メッセージ%1$@件";
+/* VoiceOver: unread replies, plural form one: the language's one form (1; in French, Portuguese and Hindi also 0); args: %1$@ = count */
+"unreadCountOne" = "新着メッセージ%1$@件";
+/* VoiceOver: unread replies, plural form two: the count is 2 (Arabic); args: %1$@ = count */
+"unreadCountTwo" = "新着メッセージ%1$@件";
+/* VoiceOver: unread replies, plural form few: 3 to 10, and every count ending in 03 to 10 (Arabic); args: %1$@ = count */
+"unreadCountFew" = "新着メッセージ%1$@件";
+/* VoiceOver: unread replies, plural form many: 11 to 99, and every count ending in 11 to 99 (Arabic); exact millions (Spanish, French, Portuguese, Italian); args: %1$@ = count */
+"unreadCountMany" = "新着メッセージ%1$@件";
+/* VoiceOver: unread replies, plural form other: every other count; args: %1$@ = count */
+"unreadCountOther" = "新着メッセージ%1$@件";
+/* A visitor's message was refused: too many messages in a short time */
+"sendRateLimited" = "短時間にメッセージが多すぎます。少し待つと再送できます。";
+/* Refused: too many new conversations at once */
+"sendNewConversationLimit" = "現在、新しい会話が多すぎます。しばらくすると再び利用できます。";
+/* Refused: the inbox takes no new conversations this month */
+"sendMonthlyLimit" = "このチャットは現在、新しい会話を開始できません。";
+/* Refused: the conversation is resolved */
+"sendConversationResolved" = "この会話は終了したため、メッセージを受け付けていません。";
+/* The in app card under a reply: who wrote it and how long ago; args: %1$@ = name, %2$@ = age */
+"cardMeta" = "%1$@ • %2$@";

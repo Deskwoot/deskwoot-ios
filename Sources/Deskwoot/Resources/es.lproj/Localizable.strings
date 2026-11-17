@@ -1,0 +1,258 @@
+/* Generated from the web messenger's dictionary. Do not edit by hand: change the dictionary and generate this file again. */
+/* Language: es (ES) */
+
+
+/* Home surface */
+"startConversation" = "Iniciar una conversación";
+"replyMinutes" = "Suele responder en unos minutos";
+"replyHours" = "Suele responder en unas horas";
+"replyDay" = "Suele responder en un día";
+"recent" = "Reciente";
+"suggested" = "Sugerido para ti";
+"supportTeam" = "Equipo de soporte";
+"resumeHint" = "Continúa donde lo dejaste";
+"you" = "Tú";
+"support" = "Soporte";
+
+/* Bootstrap */
+"loading" = "Cargando...";
+"loadError" = "No se pudo cargar el chat. Revisa tu conexión e inténtalo de nuevo.";
+"tryAgain" = "Reintentar";
+
+/* Header */
+"online" = "En línea";
+"away" = "Ausente";
+"back" = "Atrás";
+"close" = "Cerrar";
+
+/* Footer + conversation controls */
+"poweredBy" = "Con tecnología de";
+"endConversation" = "Terminar conversación";
+"ending" = "Terminando...";
+"endFailed" = "No se pudo terminar la conversación. Inténtalo de nuevo.";
+"startNewConversation" = "Iniciar una nueva conversación";
+
+/* Composer */
+"typeMessage" = "Escribe un mensaje...";
+"botReplying" = "El bot está respondiendo...";
+
+/* While Fynn runs a tool (BotIndicator): plain words, never a tool or vendor name. */
+"toolOrder" = "Revisando tu pedido…";
+"toolLookup" = "Buscando la información…";
+"toolTimes" = "Buscando horarios libres…";
+"toolAppointments" = "Revisando tus citas…";
+"toolDetails" = "Buscando tus datos…";
+"toolProducts" = "Buscando entre los productos…";
+"toolChecking" = "Revisando…";
+"uploadFailed" = "Error al subir";
+"sendFailed" = "No se pudo enviar tu mensaje. Inténtalo de nuevo.";
+"uploadingFile" = "Subiendo archivo…";
+"emojiSoon" = "Selector de emojis próximamente";
+"attachFile" = "Adjuntar archivo";
+"sendMessage" = "Enviar mensaje";
+"typeYourMessage" = "Escribe tu mensaje";
+"pickEmoji" = "Elegir emoji";
+
+/* Reply on a message (the quote above the composer and in the bubble) */
+"reply" = "Responder";
+"replyingToMessage" = "Respondiendo a un mensaje";
+"cancelReply" = "Cancelar respuesta";
+
+/* The help center article a question comes from (HelpArticleCard) */
+"helpCenterArticle" = "Artículo del centro de ayuda";
+"removeArticle" = "Quitar artículo";
+
+/* Help center */
+"searchHelp" = "Buscar ayuda";
+"searchHelpAria" = "Buscar artículos de ayuda";
+"updated" = "Actualizado el %1$@"; /* args: %1$@ = date */
+
+/* CSAT */
+"csatPrompt" = "¿Cómo fue tu atención hoy?";
+"csatTap" = "Toca %1$@ para valorar tu experiencia."; /* args: %1$@ = kind */
+"csatStar" = "una estrella";
+"csatHeart" = "un corazón";
+"csatRating" = "una valoración";
+"csatFeedbackPlaceholder" = "¿Algún comentario más? (opcional)";
+
+/* Transcript banner */
+"transcriptOffer" = "¿Quieres una copia de esta conversación?";
+"transcriptNeedEmail" = "¿A qué correo la enviamos?";
+"transcriptSent" = "Transcripción enviada a tu correo";
+"transcriptSending" = "Enviando…";
+"transcriptRetry" = "Falló. Reintentar";
+"transcriptSend" = "Enviar a mi correo";
+"emailPlaceholder" = "tu@ejemplo.com";
+"send" = "Enviar";
+
+/* Pre-chat form */
+"preChatIntro" = "Cuéntanos algunos datos para que podamos responderte.";
+"preChatSubmit" = "Iniciar conversación";
+
+/* Pre-chat / email-collect validation */
+"fieldRequired" = "Este campo es obligatorio";
+"invalidEmail" = "Introduce una dirección de correo válida.";
+"realEmail" = "Usa una dirección de correo real.";
+
+/* Email collect */
+"emailPrompt" = "Déjanos tu correo para que podamos contactarte.";
+"continueBtn" = "Continuar";
+"cancel" = "Cancelar";
+
+/* Help center search */
+"searching" = "Buscando…";
+"searchError" = "No se pudo buscar ahora. Inténtalo de nuevo.";
+"noResults" = "Sin resultados para \"%1$@\". Prueba otra palabra o pregunta en el chat."; /* args: %1$@ = q */
+
+/* CSAT (post-submit) */
+"csatThankYou" = "¡Gracias!";
+"csatFeedbackHelps" = "Tu opinión nos ayuda a mejorar.";
+"csatSubmit" = "Enviar";
+"csatSubmitting" = "Enviando…";
+"csatSubmitError" = "No se pudo enviar tu valoración. Inténtalo de nuevo.";
+
+/* Article detail */
+"articleLoading" = "Cargando…";
+"articleLoadError" = "No se pudo cargar este artículo.";
+"minRead" = "%1$@ min de lectura"; /* args: %1$@ = min */
+"timeJustNow" = "justo ahora";
+"timeMinutesAgo" = "hace %1$@ min"; /* args: %1$@ = n */
+"timeHoursAgo" = "hace %1$@ h"; /* args: %1$@ = n */
+"timeDaysAgo" = "hace %1$@ d"; /* args: %1$@ = n */
+"byAuthor" = "por %1$@"; /* args: %1$@ = author */
+"openInHelpCenter" = "Abrir en el centro de ayuda";
+"articleHelpful" = "¿Te resultó útil este artículo?";
+"yes" = "Sí";
+"no" = "No";
+"feedbackThanksYes" = "Gracias por tu opinión. Nos alegra haber ayudado.";
+"feedbackThanksNo" = "Gracias por avisarnos. Trabajaremos para mejorarlo. También puedes iniciar un chat abajo para recibir ayuda directa.";
+
+/* Tabs */
+"tabConversation" = "Conversación";
+"tabHelp" = "Centro de ayuda";
+
+/* Gating header */
+"beforeWeStart" = "Antes de empezar";
+
+/* Help center header */
+"helpHeader" = "¿Cómo podemos ayudarte?";
+"helpSub" = "Busca artículos o explora los temas populares.";
+"popularArticles" = "Artículos populares";
+
+/* CSAT a11y */
+"csatRateAria" = "Valoración %1$@ de %2$@"; /* args: %1$@ = n, %2$@ = max */
+
+/* Message meta */
+"justNow" = "Justo ahora";
+"newMessages" = "Mensajes nuevos";
+
+/* The × on a card above the launcher (see messenger/components/MessageCards.tsx) */
+"hideMessage" = "Ocultar mensaje";
+
+/* Queue position while waiting for an agent (see QueueStatus.tsx) */
+"queueNext" = "Eres el siguiente. Un agente te atenderá en breve.";
+"queuePosition" = "Eres el número %1$@ en la cola. El próximo agente disponible te atenderá."; /* args: %1$@ = n */
+
+/* Continuous chat: conversation boundaries and status lines in the thread */
+"chatClosed" = "Conversación cerrada";
+"newConversation" = "Nueva conversación";
+"resolvedByYou" = "Terminaste la conversación";
+
+/* The visitor's own "Frage geklärt" in the thread, where the button's label is not there (Fynn 2.0). */
+"questionResolved" = "Pregunta resuelta";
+"conversationResolved" = "Conversación resuelta";
+"conversationReopened" = "Conversación reabierta";
+
+/* Handover between team members (a take over or transfer): system lines with the agent's name (teamMember* when the server sends none) and the waiting line until the next one joins (see WaitingStatus.tsx) */
+"agentLeft" = "%1$@ ya no está en el chat"; /* args: %1$@ = name */
+"agentJoined" = "%1$@ ya está en el chat"; /* args: %1$@ = name */
+"teamMemberLeft" = "Un miembro del equipo ya no está en el chat";
+"teamMemberJoined" = "Un miembro del equipo ya está en el chat";
+
+/* The bot handed the conversation to the team (by what happened next), and a live chat that continues by email at the visitor's address */
+"botHandoffAssigned" = "El bot transfirió la conversación. Esperando a un agente...";
+"botHandoffQueued" = "El bot transfirió la conversación. Estás en la cola, el próximo agente disponible te atenderá.";
+"botHandoffWaiting" = "El bot transfirió la conversación. Un agente te responderá en breve.";
+"botHandoffAiAgent" = "El bot transfirió la conversación a %1$@, un agente de IA."; /* args: %1$@ = name */
+"aiAgentBadge" = "%1$@ · agente de IA"; /* args: %1$@ = name */
+"continuedByEmail" = "Esta conversación continúa por correo en %1$@"; /* args: %1$@ = email */
+"waitingNextAgent" = "En un momento te conectamos con el siguiente miembro del equipo";
+"connecting" = "Conectándote...";
+
+/* A file sent without text: the Recent row preview and a nameless file. */
+"filePreview" = "Archivo: %1$@"; /* args: %1$@ = name */
+"fileSentPreview" = "Envió un archivo";
+"fileLabel" = "Archivo";
+
+/* Error boundary fallback (see shared/WidgetErrorBoundary.tsx) */
+"crashMessage" = "Algo salió mal en el chat. Recárgalo para continuar.";
+"reloadChat" = "Recargar chat";
+
+/* Upload refusals, one per server code (see messenger/upload-errors.ts) */
+"uploadTooLarge" = "Este archivo es demasiado grande. El límite es de %1$@ MB."; /* args: %1$@ = max */
+"uploadTypeNotAllowed" = "Este tipo de archivo no se puede enviar aquí.";
+"uploadRejected" = "Nuestro análisis antivirus bloqueó este archivo.";
+"uploadScanUnavailable" = "No pudimos analizar este archivo en busca de virus. Inténtalo de nuevo en un momento.";
+"uploadStorageUnavailable" = "No pudimos guardar este archivo. Inténtalo de nuevo en un momento.";
+"uploadRateLimited" = "Demasiadas subidas. Espera un minuto e inténtalo de nuevo.";
+"uploadsDisabled" = "La subida de archivos está desactivada en este chat.";
+"uploadConversationClosed" = "Esta conversación está cerrada, así que no se pueden añadir archivos.";
+"conversationClosedReadOnly" = "Esta conversación está cerrada.";
+"uploadNeedsMessage" = "Envía primero un mensaje y luego podrás adjuntar un archivo.";
+
+/* The bot's tracking card under its reply (see TrackingCard.tsx) */
+"trackingOnItsWay" = "En camino";
+"trackingOutForDelivery" = "En reparto";
+"trackingParcel" = "Tu paquete";
+"trackingOrder" = "Pedido %1$@"; /* args: %1$@ = number */
+"trackingExpected" = "Entrega prevista: %1$@"; /* args: %1$@ = date */
+"trackingLink" = "Seguir el paquete";
+
+/* Fynn's buttons under his answer and under the greeting: the group's name for screen readers (the labels come from the server) */
+"chatOptions" = "Opciones del chat";
+
+/* Widget 2.0: the 3 designs of the open widget (start page, conversations, help, the chat header and the launcher) */
+"writeToUs" = "Escríbenos";
+"yourConversations" = "Tus conversaciones";
+"yourConversation" = "Tu conversación";
+"seeAllConversations" = "Ver las %1$@"; /* args: %1$@ = n */
+"allCount" = "Todas (%1$@)"; /* args: %1$@ = n */
+"help" = "Ayuda";
+"helpTitle" = "¿Con qué necesitas ayuda?";
+"searchPlaceholder" = "¿Qué estás buscando?";
+"clearSearch" = "Borrar búsqueda";
+"topics" = "Temas";
+"articleCount" = "%1$@ artículos"; /* args: %1$@ = n */
+"articleCountOne" = "1 artículo";
+"resultsFor" = "%1$@ artículos sobre “%2$@”"; /* args: %1$@ = n, %2$@ = q */
+"resultsForOne" = "1 artículo sobre “%1$@”"; /* args: %1$@ = q */
+"nothingFitting" = "¿Nada que encaje?";
+"botAnswersNow" = "%1$@ responde al instante."; /* args: %1$@ = name */
+"teamMinutes" = "El equipo suele responder en pocos minutos.";
+"teamHours" = "El equipo suele responder en pocas horas.";
+"teamDay" = "El equipo suele responder en un día.";
+"askName" = "Pregunta a %1$@"; /* args: %1$@ = name */
+"stillQuestions" = "¿Aún tienes preguntas?";
+"aiAssistant" = "Asistente de IA";
+"answersRightAway" = "responde al instante";
+"inTheChat" = "en el chat";
+"isInTheChat" = "%1$@ está en el chat"; /* args: %1$@ = name */
+"openConversationWith" = "Conversación abierta con %1$@"; /* args: %1$@ = name */
+"writeYourQuestion" = "Escribe tu pregunta…";
+"mightHelp" = "Quizás esto ya te ayude";
+"askAboutArticle" = "Pregunta a %1$@ sobre este artículo"; /* args: %1$@ = name */
+"writeAboutArticle" = "Escríbenos sobre este artículo";
+"noConversations" = "Todavía no hay conversaciones. Escríbenos y te responderemos.";
+"unreadMessage" = "Mensaje nuevo";
+"sections" = "Secciones";
+"today" = "Hoy";
+"yesterday" = "Ayer";
+"openChat" = "Abrir chat";
+"closeChat" = "Cerrar chat";
+"launcherDefault" = "Chatea con nosotros";
+
+/* A sentence ending with the language's own full stop, and 2 sentences in a row (a space, none in Japanese and Chinese). */
+"sentence" = "%1$@."; /* args: %1$@ = text */
+"twoSentences" = "%1$@ %2$@"; /* args: %1$@ = first, %2$@ = second */
+"youSaid" = "Tú: %1$@"; /* args: %1$@ = text */
+"openOnHelpCenter" = "Abrir en el centro de ayuda";

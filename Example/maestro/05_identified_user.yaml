@@ -1,0 +1,28 @@
+# An identified user (signed on the device for local tests only) opens
+# their conversation and writes in it.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Hello, I need help with my order 1042."
+- tapOn:
+    id: "deskwoot.composer.send"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.message.visitor"
+    timeout: 10000
+- takeScreenshot: 01-sent

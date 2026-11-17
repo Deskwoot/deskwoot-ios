@@ -1,0 +1,31 @@
+# The messenger turned to landscape and back: the thread, the composer and
+# the help keep their layout (checked on its screenshots).
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.thread"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: rot01-thread-portrait
+- setOrientation: LANDSCAPE_LEFT
+- waitForAnimationToEnd
+- takeScreenshot: rot02-thread-landscape
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Typed while turned"
+- waitForAnimationToEnd
+- takeScreenshot: rot03-thread-landscape-keyboard
+- setOrientation: PORTRAIT
+- waitForAnimationToEnd
+- takeScreenshot: rot04-thread-portrait-again
+- assertVisible: "Typed while turned"

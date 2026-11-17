@@ -1,0 +1,86 @@
+# Empfang (design 2.7, 2.18): the start page on the band, the list in one
+# card with its floating button, the help, a collection, an article with
+# its question bar, search, the chat with its band header and pills.
+# Needs the inbox set to Empfang and Fynn's buttons in the user's conversation.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.start.writeToUs"
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.conversationRow"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: e01-start
+- tapOn:
+    id: "deskwoot.start.seeAll"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.list.newConversation"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: e02-list
+- tapOn:
+    id: "deskwoot.tab.help"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.collection"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: e03-help
+- tapOn:
+    id: "deskwoot.help.collection"
+    index: 0
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.article"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: e04-collection
+- tapOn:
+    id: "deskwoot.help.article"
+    index: 0
+- extendedWaitUntil:
+    visible: "Orders placed before 2 pm.*"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: e05-article
+- tapOn:
+    id: "deskwoot.back"
+- tapOn:
+    id: "deskwoot.back"
+- tapOn:
+    id: "deskwoot.help.search"
+- inputText: "refund"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.ask"
+    timeout: 10000
+- tapOn: ".*articles for.*"
+- waitForAnimationToEnd
+- takeScreenshot: e06-results
+- tapOn:
+    id: "deskwoot.tab.conversation"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.conversationRow"
+    timeout: 10000
+- tapOn:
+    id: "deskwoot.conversationRow"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.choice"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: e07-thread

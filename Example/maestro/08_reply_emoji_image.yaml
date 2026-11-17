@@ -1,0 +1,62 @@
+# Emoji, reply to a team message from its menu, the image viewer.
+# Before the run: in the user's newest running conversation, Priya from
+# the team writes "The 50 euro card is the most popular one, by the way."
+# and the conversation holds a photo (07_photo_upload sends one).
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- setOrientation: PORTRAIT
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible: ".*The 50 euro card is the most popular one.*"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.emoji"
+- waitForAnimationToEnd
+- takeScreenshot: 01-emoji
+- tapOn: "👍"
+# A tap outside the panel closes it (the thread under it is out of reach
+# for VoiceOver and Maestro while it shows).
+- tapOn:
+    point: "50%,20%"
+- extendedWaitUntil:
+    notVisible:
+      id: "deskwoot.emojiPicker"
+    timeout: 5000
+- scrollUntilVisible:
+    element: "Priya, The 50 euro card.*"
+    direction: UP
+- longPressOn: "Priya, The 50 euro card.*"
+- waitForAnimationToEnd
+- takeScreenshot: 02-menu
+- tapOn: "Reply"
+- waitForAnimationToEnd
+- takeScreenshot: 03-reply-bar
+- inputText: " Then I take one, thanks!"
+- tapOn:
+    id: "deskwoot.composer.send"
+- extendedWaitUntil:
+    visible: ".*Then I take one.*"
+    timeout: 10000
+- takeScreenshot: 04-quote-sent
+- swipe:
+    start: "50%, 30%"
+    end: "50%, 75%"
+    duration: 500
+- tapOn:
+    id: "deskwoot.attachment.image"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.imageViewer.close"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: 05-viewer
+- tapOn:
+    id: "deskwoot.imageViewer.close"

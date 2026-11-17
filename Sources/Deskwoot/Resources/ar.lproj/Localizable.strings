@@ -1,0 +1,258 @@
+/* Generated from the web messenger's dictionary. Do not edit by hand: change the dictionary and generate this file again. */
+/* Language: ar (AR) */
+
+
+/* Home surface */
+"startConversation" = "ابدأ محادثة";
+"replyMinutes" = "يرد عادةً خلال دقائق";
+"replyHours" = "يرد عادةً خلال ساعات";
+"replyDay" = "يرد عادةً خلال يوم";
+"recent" = "الأخيرة";
+"suggested" = "مقترح لك";
+"supportTeam" = "فريق الدعم";
+"resumeHint" = "تابع من حيث توقفت";
+"you" = "أنت";
+"support" = "الدعم";
+
+/* Bootstrap */
+"loading" = "جارٍ التحميل...";
+"loadError" = "تعذّر تحميل المحادثة. تحقّق من اتصالك وحاول مرة أخرى.";
+"tryAgain" = "حاول مرة أخرى";
+
+/* Header */
+"online" = "متصل";
+"away" = "غير متاح";
+"back" = "رجوع";
+"close" = "إغلاق";
+
+/* Footer + conversation controls */
+"poweredBy" = "مقدَّم من";
+"endConversation" = "إنهاء المحادثة";
+"ending" = "جارٍ الإنهاء...";
+"endFailed" = "تعذّر إنهاء المحادثة. يرجى المحاولة مرة أخرى.";
+"startNewConversation" = "ابدأ محادثة جديدة";
+
+/* Composer */
+"typeMessage" = "اكتب رسالة...";
+"botReplying" = "الروبوت يرد...";
+
+/* While Fynn runs a tool (BotIndicator): plain words, never a tool or vendor name. */
+"toolOrder" = "جارٍ التحقق من طلبك…";
+"toolLookup" = "جارٍ البحث…";
+"toolTimes" = "جارٍ البحث عن مواعيد متاحة…";
+"toolAppointments" = "جارٍ التحقق من مواعيدك…";
+"toolDetails" = "جارٍ البحث عن بياناتك…";
+"toolProducts" = "جارٍ البحث في المنتجات…";
+"toolChecking" = "جارٍ التحقق…";
+"uploadFailed" = "فشل الرفع";
+"sendFailed" = "تعذّر إرسال رسالتك. يرجى المحاولة مرة أخرى.";
+"uploadingFile" = "جارٍ رفع الملف…";
+"emojiSoon" = "اختيار الرموز التعبيرية قريبًا";
+"attachFile" = "إرفاق ملف";
+"sendMessage" = "إرسال الرسالة";
+"typeYourMessage" = "اكتب رسالتك";
+"pickEmoji" = "اختر رمزًا تعبيريًا";
+
+/* Reply on a message (the quote above the composer and in the bubble) */
+"reply" = "رد";
+"replyingToMessage" = "رد على رسالة";
+"cancelReply" = "إلغاء الرد";
+
+/* The help center article a question comes from (HelpArticleCard) */
+"helpCenterArticle" = "مقال من مركز المساعدة";
+"removeArticle" = "إزالة المقال";
+
+/* Help center */
+"searchHelp" = "ابحث في المساعدة";
+"searchHelpAria" = "ابحث في مقالات المساعدة";
+"updated" = "تم التحديث %1$@"; /* args: %1$@ = date */
+
+/* CSAT */
+"csatPrompt" = "كيف كان الدعم اليوم؟";
+"csatTap" = "اضغط على %1$@ لتقييم تجربتك."; /* args: %1$@ = kind */
+"csatStar" = "نجمة";
+"csatHeart" = "قلب";
+"csatRating" = "تقييم";
+"csatFeedbackPlaceholder" = "أي ملاحظات إضافية؟ (اختياري)";
+
+/* Transcript banner */
+"transcriptOffer" = "هل تريد نسخة من هذه المحادثة؟";
+"transcriptNeedEmail" = "إلى أي بريد إلكتروني نرسلها؟";
+"transcriptSent" = "تم إرسال المحادثة إلى بريدك الإلكتروني";
+"transcriptSending" = "جارٍ الإرسال…";
+"transcriptRetry" = "فشل. أعد المحاولة";
+"transcriptSend" = "أرسل إلى بريدي الإلكتروني";
+"emailPlaceholder" = "you@example.com";
+"send" = "إرسال";
+
+/* Pre-chat form */
+"preChatIntro" = "يرجى مشاركة بعض التفاصيل حتى نتمكن من الرد عليك.";
+"preChatSubmit" = "ابدأ المحادثة";
+
+/* Pre-chat / email-collect validation */
+"fieldRequired" = "هذا الحقل مطلوب";
+"invalidEmail" = "يرجى إدخال بريد إلكتروني صالح.";
+"realEmail" = "يرجى استخدام بريد إلكتروني حقيقي.";
+
+/* Email collect */
+"emailPrompt" = "اترك بريدك الإلكتروني حتى نتابع معك.";
+"continueBtn" = "متابعة";
+"cancel" = "إلغاء";
+
+/* Help center search */
+"searching" = "جارٍ البحث…";
+"searchError" = "تعذّر البحث الآن. يرجى المحاولة مرة أخرى.";
+"noResults" = "لا توجد نتائج لـ \"%1$@\". جرّب كلمة أخرى أو اسأل في المحادثة."; /* args: %1$@ = q */
+
+/* CSAT (post-submit) */
+"csatThankYou" = "شكرًا لك!";
+"csatFeedbackHelps" = "ملاحظاتك تساعدنا على التحسّن.";
+"csatSubmit" = "إرسال";
+"csatSubmitting" = "جارٍ الإرسال…";
+"csatSubmitError" = "تعذّر إرسال تقييمك. يرجى المحاولة مرة أخرى.";
+
+/* Article detail */
+"articleLoading" = "جارٍ التحميل…";
+"articleLoadError" = "تعذّر تحميل هذه المقالة.";
+"minRead" = "%1$@ دقائق قراءة"; /* args: %1$@ = min */
+"timeJustNow" = "الآن";
+"timeMinutesAgo" = "قبل %1$@ د"; /* args: %1$@ = n */
+"timeHoursAgo" = "قبل %1$@ س"; /* args: %1$@ = n */
+"timeDaysAgo" = "قبل %1$@ ي"; /* args: %1$@ = n */
+"byAuthor" = "بواسطة %1$@"; /* args: %1$@ = author */
+"openInHelpCenter" = "افتح في مركز المساعدة";
+"articleHelpful" = "هل كانت هذه المقالة مفيدة؟";
+"yes" = "نعم";
+"no" = "لا";
+"feedbackThanksYes" = "شكرًا على ملاحظاتك. يسعدنا أنها كانت مفيدة.";
+"feedbackThanksNo" = "شكرًا لإخبارنا. سنعمل على تحسين ذلك. يمكنك أيضًا بدء محادثة أدناه للحصول على مساعدة مباشرة.";
+
+/* Tabs */
+"tabConversation" = "المحادثة";
+"tabHelp" = "مركز المساعدة";
+
+/* Gating header */
+"beforeWeStart" = "قبل أن نبدأ";
+
+/* Help center header */
+"helpHeader" = "كيف يمكننا المساعدة؟";
+"helpSub" = "ابحث في المقالات أو تصفّح المواضيع الشائعة.";
+"popularArticles" = "مقالات شائعة";
+
+/* CSAT a11y */
+"csatRateAria" = "تقييم %1$@ من %2$@"; /* args: %1$@ = n, %2$@ = max */
+
+/* Message meta */
+"justNow" = "الآن";
+"newMessages" = "رسائل جديدة";
+
+/* The × on a card above the launcher (see messenger/components/MessageCards.tsx) */
+"hideMessage" = "إخفاء الرسالة";
+
+/* Queue position while waiting for an agent (see QueueStatus.tsx) */
+"queueNext" = "أنت التالي في الدور. سيكون معك أحد الوكلاء خلال لحظات.";
+"queuePosition" = "أنت رقم %1$@ في قائمة الانتظار. سيتواصل معك أول وكيل متاح."; /* args: %1$@ = n */
+
+/* Continuous chat: conversation boundaries and status lines in the thread */
+"chatClosed" = "تم إغلاق المحادثة";
+"newConversation" = "محادثة جديدة";
+"resolvedByYou" = "لقد أنهيت المحادثة";
+
+/* The visitor's own "Frage geklärt" in the thread, where the button's label is not there (Fynn 2.0). */
+"questionResolved" = "تمت الإجابة عن السؤال";
+"conversationResolved" = "تم حل المحادثة";
+"conversationReopened" = "تمت إعادة فتح المحادثة";
+
+/* Handover between team members (a take over or transfer): system lines with the agent's name (teamMember* when the server sends none) and the waiting line until the next one joins (see WaitingStatus.tsx) */
+"agentLeft" = "%1$@ لم يعد في المحادثة"; /* args: %1$@ = name */
+"agentJoined" = "%1$@ الآن في المحادثة"; /* args: %1$@ = name */
+"teamMemberLeft" = "أحد أعضاء الفريق لم يعد في المحادثة";
+"teamMemberJoined" = "أحد أعضاء الفريق الآن في المحادثة";
+
+/* The bot handed the conversation to the team (by what happened next), and a live chat that continues by email at the visitor's address */
+"botHandoffAssigned" = "حوّل البوت المحادثة. في انتظار أحد الوكلاء...";
+"botHandoffQueued" = "حوّل البوت المحادثة. أنت في قائمة الانتظار، وسيتواصل معك أول وكيل متاح.";
+"botHandoffWaiting" = "حوّل البوت المحادثة. سيرد عليك أحد الوكلاء قريبًا.";
+"botHandoffAiAgent" = "حوّل البوت المحادثة إلى %1$@، وهو وكيل ذكاء اصطناعي."; /* args: %1$@ = name */
+"aiAgentBadge" = "%1$@ · وكيل ذكاء اصطناعي"; /* args: %1$@ = name */
+"continuedByEmail" = "تستمر هذه المحادثة عبر البريد الإلكتروني على %1$@"; /* args: %1$@ = email */
+"waitingNextAgent" = "سيتم توصيلك بعضو الفريق التالي خلال لحظات";
+"connecting" = "جارٍ توصيلك...";
+
+/* A file sent without text: the Recent row preview and a nameless file. */
+"filePreview" = "ملف: %1$@"; /* args: %1$@ = name */
+"fileSentPreview" = "تم إرسال ملف";
+"fileLabel" = "ملف";
+
+/* Error boundary fallback (see shared/WidgetErrorBoundary.tsx) */
+"crashMessage" = "حدث خطأ في المحادثة. أعد تحميلها للمتابعة.";
+"reloadChat" = "إعادة تحميل المحادثة";
+
+/* Upload refusals, one per server code (see messenger/upload-errors.ts) */
+"uploadTooLarge" = "هذا الملف كبير جدًا. الحد الأقصى لحجم الملف %1$@ ميغابايت."; /* args: %1$@ = max */
+"uploadTypeNotAllowed" = "لا يمكن إرسال هذا النوع من الملفات هنا.";
+"uploadRejected" = "حظر فحص الفيروسات هذا الملف.";
+"uploadScanUnavailable" = "تعذّر فحص هذا الملف بحثًا عن الفيروسات. حاول مرة أخرى بعد قليل.";
+"uploadStorageUnavailable" = "تعذّر حفظ هذا الملف. حاول مرة أخرى بعد قليل.";
+"uploadRateLimited" = "عدد كبير جدًا من عمليات الرفع. انتظر دقيقة ثم حاول مرة أخرى.";
+"uploadsDisabled" = "رفع الملفات غير مفعّل في هذه المحادثة.";
+"uploadConversationClosed" = "هذه المحادثة مغلقة، لذا لا يمكن إضافة ملفات.";
+"conversationClosedReadOnly" = "هذه المحادثة مغلقة.";
+"uploadNeedsMessage" = "أرسل رسالة أولًا، ثم يمكنك إرفاق ملف.";
+
+/* The bot's tracking card under its reply (see TrackingCard.tsx) */
+"trackingOnItsWay" = "في الطريق";
+"trackingOutForDelivery" = "خرج للتوصيل";
+"trackingParcel" = "طردك";
+"trackingOrder" = "الطلب %1$@"; /* args: %1$@ = number */
+"trackingExpected" = "التسليم المتوقع: %1$@"; /* args: %1$@ = date */
+"trackingLink" = "تتبّع طردك";
+
+/* Fynn's buttons under his answer and under the greeting: the group's name for screen readers (the labels come from the server) */
+"chatOptions" = "خيارات المحادثة";
+
+/* Widget 2.0: the 3 designs of the open widget (start page, conversations, help, the chat header and the launcher) */
+"writeToUs" = "راسلنا";
+"yourConversations" = "محادثاتك";
+"yourConversation" = "محادثتك";
+"seeAllConversations" = "عرض الكل (%1$@)"; /* args: %1$@ = n */
+"allCount" = "الكل (%1$@)"; /* args: %1$@ = n */
+"help" = "المساعدة";
+"helpTitle" = "بماذا تحتاج إلى مساعدة؟";
+"searchPlaceholder" = "عمّ تبحث؟";
+"clearSearch" = "مسح البحث";
+"topics" = "المواضيع";
+"articleCount" = "%1$@ مقالات"; /* args: %1$@ = n */
+"articleCountOne" = "مقال واحد";
+"resultsFor" = "%1$@ مقالات عن “%2$@”"; /* args: %1$@ = n, %2$@ = q */
+"resultsForOne" = "مقال واحد عن “%1$@”"; /* args: %1$@ = q */
+"nothingFitting" = "لم تجد ما يناسبك؟";
+"botAnswersNow" = "%1$@ يرد فورًا."; /* args: %1$@ = name */
+"teamMinutes" = "يرد الفريق عادةً خلال دقائق.";
+"teamHours" = "يرد الفريق عادةً خلال ساعات.";
+"teamDay" = "يرد الفريق عادةً خلال يوم.";
+"askName" = "اسأل %1$@"; /* args: %1$@ = name */
+"stillQuestions" = "هل لديك أسئلة أخرى؟";
+"aiAssistant" = "مساعد ذكاء اصطناعي";
+"answersRightAway" = "يرد فورًا";
+"inTheChat" = "في المحادثة";
+"isInTheChat" = "%1$@ في المحادثة"; /* args: %1$@ = name */
+"openConversationWith" = "محادثة مفتوحة مع %1$@"; /* args: %1$@ = name */
+"writeYourQuestion" = "اكتب سؤالك…";
+"mightHelp" = "ربما يساعدك هذا";
+"askAboutArticle" = "اسأل %1$@ عن هذا المقال"; /* args: %1$@ = name */
+"writeAboutArticle" = "راسلنا بشأن هذا المقال";
+"noConversations" = "لا توجد محادثات بعد. راسلنا وسنعود إليك.";
+"unreadMessage" = "رسالة جديدة";
+"sections" = "الأقسام";
+"today" = "اليوم";
+"yesterday" = "أمس";
+"openChat" = "فتح المحادثة";
+"closeChat" = "إغلاق المحادثة";
+"launcherDefault" = "تحدث معنا";
+
+/* A sentence ending with the language's own full stop, and 2 sentences in a row (a space, none in Japanese and Chinese). */
+"sentence" = "%1$@."; /* args: %1$@ = text */
+"twoSentences" = "%1$@ %2$@"; /* args: %1$@ = first, %2$@ = second */
+"youSaid" = "أنت: %1$@"; /* args: %1$@ = text */
+"openOnHelpCenter" = "افتح في مركز المساعدة";

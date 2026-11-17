@@ -1,0 +1,73 @@
+# The example app: every public call of the SDK against a local Deskwoot
+# server. Generate the Xcode project with `xcodegen` in this folder; the
+# project itself is not committed.
+name: DeskwootExample
+options:
+  bundleIdPrefix: com.deskwoot
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+packages:
+  Deskwoot:
+    path: ..
+targets:
+  DeskwootExample:
+    type: application
+    platform: iOS
+    sources:
+      - DeskwootExample
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deskwoot.example
+        # Push Notifications, as the capability adds it: Apple gives the app
+        # a device token only with this entitlement.
+        CODE_SIGN_ENTITLEMENTS: DeskwootExample/DeskwootExample.entitlements
+        INFOPLIST_FILE: DeskwootExample/Info.plist
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+    dependencies:
+      - package: Deskwoot
+      - target: NotificationService
+  # A notification service extension: the SDK builds for app extensions and
+  # its payload check runs there without setup.
+  NotificationService:
+    type: app-extension
+    platform: iOS
+    sources:
+      - NotificationService
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deskwoot.example.NotificationService
+        INFOPLIST_FILE: NotificationService/Info.plist
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+    dependencies:
+      - package: Deskwoot
+  # Two empty apps that differ only by the SDK, to measure what it adds.
+  SizeProbeBase:
+    type: application
+    platform: iOS
+    sources:
+      - path: SizeProbe/Base
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deskwoot.sizeprobe.base
+        INFOPLIST_FILE: SizeProbe/Info.plist
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+  SizeProbeSDK:
+    type: application
+    platform: iOS
+    sources:
+      - path: SizeProbe/SDK
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deskwoot.sizeprobe.sdk
+        INFOPLIST_FILE: SizeProbe/Info.plist
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - package: Deskwoot

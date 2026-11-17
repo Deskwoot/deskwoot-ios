@@ -1,0 +1,27 @@
+# The keyboard stays up while Fynn replies and after.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: new
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.composer.field"
+- tapOn:
+    id: "deskwoot.composer.send"
+- takeScreenshot: bot-turn-keyboard-up
+- extendedWaitUntil:
+    notVisible:
+      id: "deskwoot.typing"
+    timeout: 45000
+- waitForAnimationToEnd
+- takeScreenshot: after-the-turn-keyboard-up

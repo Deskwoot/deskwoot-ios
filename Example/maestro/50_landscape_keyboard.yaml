@@ -1,0 +1,51 @@
+# Landscape with the keyboard up in the look the inbox has (LOOK names the
+# screenshots): the header, the thread and the composer stay inside the
+# safe area beside the camera and the corners; the emoji grid stays on
+# screen above the field.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: conversation
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.composer.field"
+    timeout: 20000
+- setOrientation: LANDSCAPE_LEFT
+- waitForAnimationToEnd
+- takeScreenshot: land-${LOOK}-thread
+- tapOn:
+    id: "deskwoot.composer.field"
+- inputText: "Typed in landscape"
+- waitForAnimationToEnd
+- takeScreenshot: land-${LOOK}-keyboard
+- runFlow:
+    when:
+      visible:
+        id: "deskwoot.composer.emoji"
+    commands:
+      - tapOn:
+          id: "deskwoot.composer.emoji"
+      - extendedWaitUntil:
+          visible:
+            id: "deskwoot.emojiPicker"
+          timeout: 5000
+      - waitForAnimationToEnd
+      - takeScreenshot: land-${LOOK}-emoji
+      # A tap outside the panel closes it: the thread, left of the panel
+      # and between the header and the field.
+      - tapOn:
+          point: "15%,22%"
+      - extendedWaitUntil:
+          notVisible:
+            id: "deskwoot.emojiPicker"
+          timeout: 5000
+- setOrientation: PORTRAIT
+- waitForAnimationToEnd
+- assertVisible: "Typed in landscape"

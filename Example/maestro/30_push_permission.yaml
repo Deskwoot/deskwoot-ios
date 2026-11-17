@@ -1,0 +1,28 @@
+# Push, step 1: the identified user opens the app, the APP asks for the
+# notification permission (the SDK never does) and hands its token over;
+# the SDK registers the phone at the local server's device route.
+# Pushes then go in with `xcrun simctl push` (31 to 33).
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    clearState: true
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWPush: "YES"
+      DWPushToken: "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90"
+- extendedWaitUntil:
+    visible: "Allow|Erlauben"
+    timeout: 10000
+    optional: true
+- tapOn:
+    text: "Allow|Erlauben"
+    optional: true
+- extendedWaitUntil:
+    visible:
+      id: "demo.present"
+    timeout: 20000

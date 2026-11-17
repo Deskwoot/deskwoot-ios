@@ -1,0 +1,33 @@
+# The launcher over a host screen that hides the status
+# bar and allows portrait only; the status bar stays hidden.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWLauncher: "YES"
+- extendedWaitUntil:
+    visible:
+      id: "demo.present"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "demo.fullScreen"
+    direction: DOWN
+- tapOn:
+    id: "demo.fullScreen"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.launcher"
+    timeout: 10000
+- extendedWaitUntil:
+    visible:
+      id: "demo.fullScreenView"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: status-bar-hidden-with-launcher
+- tapOn:
+    id: "demo.fullScreenClose"

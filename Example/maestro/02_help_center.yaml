@@ -1,0 +1,57 @@
+# The help center: topics, a collection, an article with its vote, search.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWOpen: help
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.collection"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: 01-help
+- tapOn:
+    id: "deskwoot.help.collection"
+    index: 0
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.help.article"
+    timeout: 10000
+- takeScreenshot: 02-collection
+- tapOn:
+    id: "deskwoot.help.article"
+    index: 0
+- extendedWaitUntil:
+    visible: "Orders placed before 2 pm.*"
+    timeout: 10000
+- takeScreenshot: 03-article
+- scrollUntilVisible:
+    element:
+      id: "deskwoot.article.voteYes"
+    direction: DOWN
+- takeScreenshot: 04-vote
+- tapOn:
+    id: "deskwoot.article.voteYes"
+- takeScreenshot: 05-voted
+- tapOn:
+    id: "deskwoot.back"
+- tapOn:
+    id: "deskwoot.back"
+- tapOn:
+    id: "deskwoot.help.search"
+- inputText: "refund"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.ask"
+    timeout: 10000
+- takeScreenshot: 06-results
+- tapOn:
+    id: "deskwoot.tab.conversation"
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.start.writeToUs"
+    timeout: 5000

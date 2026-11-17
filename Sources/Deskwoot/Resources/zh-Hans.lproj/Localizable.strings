@@ -1,0 +1,258 @@
+/* Generated from the web messenger's dictionary. Do not edit by hand: change the dictionary and generate this file again. */
+/* Language: zh (ZH) */
+
+
+/* Home surface */
+"startConversation" = "开始对话";
+"replyMinutes" = "通常几分钟内回复";
+"replyHours" = "通常几小时内回复";
+"replyDay" = "通常一天内回复";
+"recent" = "最近";
+"suggested" = "为你推荐";
+"supportTeam" = "客服团队";
+"resumeHint" = "从上次中断处继续";
+"you" = "你";
+"support" = "客服";
+
+/* Bootstrap */
+"loading" = "加载中...";
+"loadError" = "无法加载聊天。请检查网络连接后重试。";
+"tryAgain" = "重试";
+
+/* Header */
+"online" = "在线";
+"away" = "离开";
+"back" = "返回";
+"close" = "关闭";
+
+/* Footer + conversation controls */
+"poweredBy" = "技术支持";
+"endConversation" = "结束对话";
+"ending" = "正在结束...";
+"endFailed" = "无法结束对话，请重试。";
+"startNewConversation" = "开始新对话";
+
+/* Composer */
+"typeMessage" = "输入消息...";
+"botReplying" = "机器人正在回复...";
+
+/* While Fynn runs a tool (BotIndicator): plain words, never a tool or vendor name. */
+"toolOrder" = "正在查询您的订单…";
+"toolLookup" = "正在查找…";
+"toolTimes" = "正在查找空闲时间…";
+"toolAppointments" = "正在查看您的预约…";
+"toolDetails" = "正在查找您的信息…";
+"toolProducts" = "正在搜索商品…";
+"toolChecking" = "正在核实…";
+"uploadFailed" = "上传失败";
+"sendFailed" = "消息发送失败，请重试。";
+"uploadingFile" = "正在上传文件…";
+"emojiSoon" = "表情选择器即将推出";
+"attachFile" = "添加附件";
+"sendMessage" = "发送消息";
+"typeYourMessage" = "输入你的消息";
+"pickEmoji" = "选择表情";
+
+/* Reply on a message (the quote above the composer and in the bubble) */
+"reply" = "回复";
+"replyingToMessage" = "回复一条消息";
+"cancelReply" = "取消回复";
+
+/* The help center article a question comes from (HelpArticleCard) */
+"helpCenterArticle" = "帮助中心文章";
+"removeArticle" = "移除文章";
+
+/* Help center */
+"searchHelp" = "搜索帮助";
+"searchHelpAria" = "搜索帮助文章";
+"updated" = "更新于 %1$@"; /* args: %1$@ = date */
+
+/* CSAT */
+"csatPrompt" = "今天的服务怎么样？";
+"csatTap" = "点击%1$@为本次体验评分。"; /* args: %1$@ = kind */
+"csatStar" = "星星";
+"csatHeart" = "爱心";
+"csatRating" = "评分";
+"csatFeedbackPlaceholder" = "还有其他反馈吗？（可选）";
+
+/* Transcript banner */
+"transcriptOffer" = "需要一份本次对话的记录吗？";
+"transcriptNeedEmail" = "发送到哪个邮箱？";
+"transcriptSent" = "对话记录已发送到你的邮箱";
+"transcriptSending" = "发送中…";
+"transcriptRetry" = "失败，重试";
+"transcriptSend" = "发送到我的邮箱";
+"emailPlaceholder" = "you@example.com";
+"send" = "发送";
+
+/* Pre-chat form */
+"preChatIntro" = "请留下一些信息，方便我们联系你。";
+"preChatSubmit" = "开始对话";
+
+/* Pre-chat / email-collect validation */
+"fieldRequired" = "此项为必填";
+"invalidEmail" = "请输入有效的邮箱地址。";
+"realEmail" = "请使用真实的邮箱地址。";
+
+/* Email collect */
+"emailPrompt" = "留下你的邮箱，方便我们后续联系。";
+"continueBtn" = "继续";
+"cancel" = "取消";
+
+/* Help center search */
+"searching" = "搜索中…";
+"searchError" = "暂时无法搜索，请重试。";
+"noResults" = "没有找到与“%1$@”相关的结果。试试其他关键词，或在对话中提问。"; /* args: %1$@ = q */
+
+/* CSAT (post-submit) */
+"csatThankYou" = "感谢你！";
+"csatFeedbackHelps" = "你的反馈帮助我们做得更好。";
+"csatSubmit" = "提交";
+"csatSubmitting" = "发送中…";
+"csatSubmitError" = "评分发送失败，请重试。";
+
+/* Article detail */
+"articleLoading" = "加载中…";
+"articleLoadError" = "无法加载这篇文章。";
+"minRead" = "阅读约 %1$@ 分钟"; /* args: %1$@ = min */
+"timeJustNow" = "刚刚";
+"timeMinutesAgo" = "%1$@ 分钟前"; /* args: %1$@ = n */
+"timeHoursAgo" = "%1$@ 小时前"; /* args: %1$@ = n */
+"timeDaysAgo" = "%1$@ 天前"; /* args: %1$@ = n */
+"byAuthor" = "作者：%1$@"; /* args: %1$@ = author */
+"openInHelpCenter" = "在帮助中心打开";
+"articleHelpful" = "这篇文章有帮助吗？";
+"yes" = "是";
+"no" = "否";
+"feedbackThanksYes" = "感谢反馈，很高兴能帮到你。";
+"feedbackThanksNo" = "感谢告知，我们会继续改进。你也可以在下方开始对话获取直接帮助。";
+
+/* Tabs */
+"tabConversation" = "对话";
+"tabHelp" = "帮助中心";
+
+/* Gating header */
+"beforeWeStart" = "开始之前";
+
+/* Help center header */
+"helpHeader" = "需要什么帮助？";
+"helpSub" = "搜索文章或浏览热门主题。";
+"popularArticles" = "热门文章";
+
+/* CSAT a11y */
+"csatRateAria" = "评分 %1$@（满分 %2$@）"; /* args: %1$@ = n, %2$@ = max */
+
+/* Message meta */
+"justNow" = "刚刚";
+"newMessages" = "新消息";
+
+/* The × on a card above the launcher (see messenger/components/MessageCards.tsx) */
+"hideMessage" = "隐藏消息";
+
+/* Queue position while waiting for an agent (see QueueStatus.tsx) */
+"queueNext" = "下一位就是您。客服将很快为您服务。";
+"queuePosition" = "您排在第 %1$@ 位。下一位空闲的客服将为您服务。"; /* args: %1$@ = n */
+
+/* Continuous chat: conversation boundaries and status lines in the thread */
+"chatClosed" = "对话已关闭";
+"newConversation" = "新对话";
+"resolvedByYou" = "您已结束对话";
+
+/* The visitor's own "Frage geklärt" in the thread, where the button's label is not there (Fynn 2.0). */
+"questionResolved" = "问题已解决";
+"conversationResolved" = "对话已解决";
+"conversationReopened" = "对话已重新打开";
+
+/* Handover between team members (a take over or transfer): system lines with the agent's name (teamMember* when the server sends none) and the waiting line until the next one joins (see WaitingStatus.tsx) */
+"agentLeft" = "%1$@ 已不在聊天中"; /* args: %1$@ = name */
+"agentJoined" = "%1$@ 现在在聊天中"; /* args: %1$@ = name */
+"teamMemberLeft" = "一位团队成员已不在聊天中";
+"teamMemberJoined" = "一位团队成员现在在聊天中";
+
+/* The bot handed the conversation to the team (by what happened next), and a live chat that continues by email at the visitor's address */
+"botHandoffAssigned" = "机器人已转接对话。正在等待客服...";
+"botHandoffQueued" = "机器人已转接对话。您已在排队中，下一位空闲的客服将为您服务。";
+"botHandoffWaiting" = "机器人已转接对话。客服将很快回复您。";
+"botHandoffAiAgent" = "机器人已将对话转接给 AI 智能体 %1$@。"; /* args: %1$@ = name */
+"aiAgentBadge" = "%1$@ · AI 智能体"; /* args: %1$@ = name */
+"continuedByEmail" = "此对话将通过邮件在 %1$@ 继续"; /* args: %1$@ = email */
+"waitingNextAgent" = "稍后将为您转接下一位团队成员";
+"connecting" = "正在为您转接...";
+
+/* A file sent without text: the Recent row preview and a nameless file. */
+"filePreview" = "文件：%1$@"; /* args: %1$@ = name */
+"fileSentPreview" = "发送了一个文件";
+"fileLabel" = "文件";
+
+/* Error boundary fallback (see shared/WidgetErrorBoundary.tsx) */
+"crashMessage" = "聊天出现问题。请重新加载以继续。";
+"reloadChat" = "重新加载聊天";
+
+/* Upload refusals, one per server code (see messenger/upload-errors.ts) */
+"uploadTooLarge" = "文件过大。文件大小上限为 %1$@ MB。"; /* args: %1$@ = max */
+"uploadTypeNotAllowed" = "此处无法发送此类文件。";
+"uploadRejected" = "病毒扫描已拦截此文件。";
+"uploadScanUnavailable" = "无法对此文件进行病毒检查。请稍后重试。";
+"uploadStorageUnavailable" = "无法保存此文件。请稍后重试。";
+"uploadRateLimited" = "上传次数过多。请等待一分钟后重试。";
+"uploadsDisabled" = "此聊天已关闭文件上传。";
+"uploadConversationClosed" = "此对话已关闭，无法添加文件。";
+"conversationClosedReadOnly" = "此对话已关闭。";
+"uploadNeedsMessage" = "请先发送一条消息，然后即可附加文件。";
+
+/* The bot's tracking card under its reply (see TrackingCard.tsx) */
+"trackingOnItsWay" = "运输中";
+"trackingOutForDelivery" = "派送中";
+"trackingParcel" = "你的包裹";
+"trackingOrder" = "订单 %1$@"; /* args: %1$@ = number */
+"trackingExpected" = "预计送达：%1$@"; /* args: %1$@ = date */
+"trackingLink" = "跟踪包裹";
+
+/* Fynn's buttons under his answer and under the greeting: the group's name for screen readers (the labels come from the server) */
+"chatOptions" = "聊天选项";
+
+/* Widget 2.0: the 3 designs of the open widget (start page, conversations, help, the chat header and the launcher) */
+"writeToUs" = "给我们留言";
+"yourConversations" = "你的对话";
+"yourConversation" = "你的对话";
+"seeAllConversations" = "查看全部 %1$@ 个"; /* args: %1$@ = n */
+"allCount" = "全部 %1$@ 个"; /* args: %1$@ = n */
+"help" = "帮助";
+"helpTitle" = "你需要什么帮助？";
+"searchPlaceholder" = "你在找什么？";
+"clearSearch" = "清除搜索";
+"topics" = "主题";
+"articleCount" = "%1$@ 篇文章"; /* args: %1$@ = n */
+"articleCountOne" = "1 篇文章";
+"resultsFor" = "关于“%2$@”的 %1$@ 篇文章"; /* args: %1$@ = n, %2$@ = q */
+"resultsForOne" = "关于“%1$@”的 1 篇文章"; /* args: %1$@ = q */
+"nothingFitting" = "没有合适的？";
+"botAnswersNow" = "%1$@ 会立即回答。"; /* args: %1$@ = name */
+"teamMinutes" = "团队通常几分钟内回复。";
+"teamHours" = "团队通常几小时内回复。";
+"teamDay" = "团队通常一天内回复。";
+"askName" = "问问 %1$@"; /* args: %1$@ = name */
+"stillQuestions" = "还有问题吗？";
+"aiAssistant" = "AI 助手";
+"answersRightAway" = "立即回答";
+"inTheChat" = "在对话中";
+"isInTheChat" = "%1$@ 在对话中"; /* args: %1$@ = name */
+"openConversationWith" = "与 %1$@ 的进行中的对话"; /* args: %1$@ = name */
+"writeYourQuestion" = "输入你的问题…";
+"mightHelp" = "这也许已经能帮到你";
+"askAboutArticle" = "向 %1$@ 询问这篇文章"; /* args: %1$@ = name */
+"writeAboutArticle" = "就这篇文章给我们留言";
+"noConversations" = "还没有对话。给我们留言，我们会回复你。";
+"unreadMessage" = "新消息";
+"sections" = "区域";
+"today" = "今天";
+"yesterday" = "昨天";
+"openChat" = "打开聊天";
+"closeChat" = "关闭聊天";
+"launcherDefault" = "和我们聊天";
+
+/* A sentence ending with the language's own full stop, and 2 sentences in a row (a space, none in Japanese and Chinese). */
+"sentence" = "%1$@。"; /* args: %1$@ = text */
+"twoSentences" = "%1$@%2$@"; /* args: %1$@ = first, %2$@ = second */
+"youSaid" = "你：%1$@"; /* args: %1$@ = text */
+"openOnHelpCenter" = "在帮助中心打开";

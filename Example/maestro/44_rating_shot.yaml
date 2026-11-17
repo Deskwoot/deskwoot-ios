@@ -1,0 +1,28 @@
+# One rating style for a screenshot, with the style set and
+# the identified user's newest conversation resolved; this flow opens it and rates 4.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.conversationRow"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.conversationRow"
+    index: 0
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.csat.rating.4"
+    timeout: 20000
+- tapOn:
+    id: "deskwoot.csat.rating.4"
+- waitForAnimationToEnd
+- takeScreenshot: ${NAME}

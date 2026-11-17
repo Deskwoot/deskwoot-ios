@@ -1,0 +1,18 @@
+# A change of the inbox's look while the messenger is open, part 2: the app
+# comes back to the foreground, the messenger loads the new look and builds
+# the same conversation with the same draft in it, never the start page.
+# The app keeps running: the server of part 1 stays.
+appId: com.deskwoot.example
+---
+- pressKey: Home
+- launchApp:
+    stopApp: false
+- extendedWaitUntil:
+    visible: ".*Draft through the new look.*"
+    timeout: 20000
+- assertVisible:
+    id: "deskwoot.thread"
+- assertNotVisible:
+    id: "deskwoot.start.writeToUs"
+- waitForAnimationToEnd
+- takeScreenshot: look-after

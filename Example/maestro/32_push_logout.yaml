@@ -1,0 +1,19 @@
+# Push, step 3: a logout takes the phone off the visitor before the SDK
+# forgets the bearer (the device row is gone afterwards).
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWPushToken: "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90"
+- extendedWaitUntil:
+    visible:
+      id: "demo.logout"
+    timeout: 20000
+- tapOn:
+    id: "demo.logout"

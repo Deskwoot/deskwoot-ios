@@ -1,0 +1,52 @@
+# The messenger in Arabic, right to left on every surface of the look the
+# inbox has (LOOK names the screenshots): the start, the thread and the
+# help; in Direkt the help lies as a sheet over the chat.
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- setOrientation: PORTRAIT
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+      DWLanguage: ar
+      DWOpen: start
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.messenger"
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.close"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: ar-${LOOK}-start
+- runFlow:
+    when:
+      visible:
+        id: "deskwoot.direkt.help"
+    commands:
+      - tapOn:
+          id: "deskwoot.direkt.help"
+      - extendedWaitUntil:
+          visible:
+            id: "deskwoot.help.collection"
+          timeout: 10000
+      - waitForAnimationToEnd
+      - takeScreenshot: ar-${LOOK}-help-sheet
+- runFlow:
+    when:
+      visible:
+        id: "deskwoot.tab.help"
+    commands:
+      - tapOn:
+          id: "deskwoot.tab.help"
+      - extendedWaitUntil:
+          visible:
+            id: "deskwoot.help.collection"
+          timeout: 10000
+      - waitForAnimationToEnd
+      - takeScreenshot: ar-${LOOK}-help

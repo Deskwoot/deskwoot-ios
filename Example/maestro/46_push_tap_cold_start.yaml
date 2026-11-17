@@ -1,0 +1,27 @@
+# A tap on a notification starts the app: the messenger shows its loading
+# state until the signed in user is loaded, then the tapped conversation,
+# not the newest one. The app is not running before; a push for an older
+# conversation of the user goes in every 2 s while this flow taps the
+# banner's place. DW_TEXT is a reply in that conversation. The app starts
+# without launch arguments: it keeps the server and token of its last launch
+# (run a flow that passes them first, as 30_push_permission does).
+appId: com.deskwoot.example
+---
+- repeat:
+    while:
+      notVisible:
+        id: "deskwoot.thread"
+    times: 20
+    commands:
+      - tapOn:
+          point: "50%,9%"
+      - extendedWaitUntil:
+          visible:
+            id: "deskwoot.thread"
+          timeout: 1500
+          optional: true
+- extendedWaitUntil:
+    visible: ".*${DW_TEXT}.*"
+    timeout: 20000
+- waitForAnimationToEnd
+- takeScreenshot: cold-tap-opened

@@ -1,0 +1,36 @@
+# Push, step 2: a tap on a Deskwoot banner opens that conversation.
+# A push goes in every 2 s while this flow taps the banner's place
+# (Maestro needs a few seconds to start, longer than a banner stays).
+appId: com.deskwoot.example
+env:
+  DW_SERVER: http://localhost:3077
+  DW_USER: ios_4711
+---
+- launchApp:
+    arguments:
+      DWToken: ${DW_TOKEN}
+      DWServer: ${DW_SERVER}
+      DWUser: ${DW_USER}
+- extendedWaitUntil:
+    visible:
+      id: "demo.present"
+    timeout: 20000
+- repeat:
+    while:
+      notVisible:
+        id: "deskwoot.thread"
+    times: 20
+    commands:
+      - tapOn:
+          point: "50%,9%"
+      - extendedWaitUntil:
+          visible:
+            id: "deskwoot.thread"
+          timeout: 1500
+          optional: true
+- extendedWaitUntil:
+    visible:
+      id: "deskwoot.thread"
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: p02-tap-opened
