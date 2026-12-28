@@ -197,7 +197,7 @@ final class SessionRulesTests: XCTestCase {
         XCTAssertEqual(body, [
             "widgetToken": .string(Fixtures.widgetToken),
             "status": "loaded",
-            "app": ["platform": "ios", "id": .string(h.engine.deps.appId), "sdk": "1.0.0", "debug": .bool(h.engine.deps.debugBuild)],
+            "app": ["platform": "ios", "id": .string(h.engine.deps.appId), "sdk": "1.0.1", "debug": .bool(h.engine.deps.debugBuild)],
         ])
     }
 

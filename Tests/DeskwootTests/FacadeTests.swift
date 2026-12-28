@@ -74,7 +74,7 @@ final class FacadeTests: XCTestCase {
         XCTAssertTrue(Deskwoot.session === first, "the same token again does nothing")
         await waitUntil { Deskwoot.unreadCount == 2 }
         await waitUntil { posted.values == [2] }
-        XCTAssertEqual(Deskwoot.sdkVersion, "1.0.0")
+        XCTAssertEqual(Deskwoot.sdkVersion, "1.0.1")
         XCTAssertEqual(Deskwoot.baseURL.absoluteString, "https://deskwoot.com")
 
         Deskwoot.logout()
