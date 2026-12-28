@@ -541,13 +541,21 @@ enum Markdown {
                         flushText()
                         let target = url.hasPrefix("www.") ? "http://" + url : url
                         out.append(.link(url: target, [.text(url)]))
+                    } else if let address = bareEmail() {
+                        flushText()
+                        out.append(.link(url: "mailto:" + address, [.text(address)]))
                     } else {
                         buffer.append(c)
                         index += 1
                     }
                 default:
-                    buffer.append(c)
-                    index += 1
+                    if let address = bareEmail() {
+                        flushText()
+                        out.append(.link(url: "mailto:" + address, [.text(address)]))
+                    } else {
+                        buffer.append(c)
+                        index += 1
+                    }
                 }
             }
             flushText()
@@ -644,14 +652,38 @@ enum Markdown {
             return url
         }
 
-        /// `**strong**`, `__strong__`, `*em*`, `_em_`, `~~strike~~`.
+        /// A bare email address (GFM autolink) at the start of a word. Reads each word once, so a long text stays cheap.
+        mutating func bareEmail() -> String? {
+            func isPart(_ c: Character, _ more: String) -> Bool { c.isASCII && (c.isLetter || c.isNumber || more.contains(c)) }
+            guard chars[index].isASCII, chars[index].isLetter || chars[index].isNumber else { return nil }
+            if index > 0, isPart(chars[index - 1], "._+-@") { return nil }
+            var at = index
+            while at < chars.count, isPart(chars[at], "._+-") { at += 1 }
+            guard at < chars.count, chars[at] == "@" else { return nil }
+            var end = at + 1
+            while end < chars.count, isPart(chars[end], "._-") { end += 1 }
+            while end > at + 1, chars[end - 1] == "." { end -= 1 }
+            let host = String(chars[(at + 1)..<end])
+            guard let last = host.last, last != "-", last != "_", host.contains("."), !host.hasPrefix("."), !host.contains("..") else { return nil }
+            let address = String(chars[index..<end])
+            index = end
+            return address
+        }
+
+        /// `***both***`, `**strong**`, `__strong__`, `*em*`, `_em_`, `~~strike~~`.
         mutating func emphasis(depth: Int) -> MDInline? {
             guard depth < 6 else { return nil }
             let c = chars[index]
             var run = 0
-            while index + run < chars.count, chars[index + run] == c, run < 3 { run += 1 }
+            while index + run < chars.count, chars[index + run] == c, run < 4 { run += 1 }
             if c == "~" && run < 2 { return nil }
-            let width = c == "~" ? 2 : min(run, 2)
+            // 3 marks are bold and italic at once; when no 3 close them, 2 may still open.
+            if c != "~", run == 3, let both = emphasis(width: 3, depth: depth) { return both }
+            return emphasis(width: c == "~" ? 2 : min(run, 2), depth: depth)
+        }
+
+        private mutating func emphasis(width: Int, depth: Int) -> MDInline? {
+            let c = chars[index]
             let marker = String(repeating: String(c), count: width)
             // An opener is followed by text, not a space.
             guard index + width < chars.count, !chars[index + width].isWhitespace else { return nil }
@@ -662,11 +694,14 @@ enum Markdown {
             while search + width <= chars.count {
                 if chars[search] == "\\" { search += 2; continue }
                 if chars[search] == "`" { search += 1; continue }
+                // 2 in a row belong to something bold inside, also where that begins after a space.
+                if width == 1, chars[search] == c, search + 1 < chars.count, chars[search + 1] == c { search += 2; continue }
                 if Array(chars[search..<search + width]) == Array(marker), !chars[search - 1].isWhitespace {
                     let after = search + width
                     let nextSame = after < chars.count && chars[after] == c
-                    if width == 1 && nextSame {
-                        search += 2
+                    // Of 3 marks in a row the first closes what is inside: `**Note: *read this***`.
+                    if width == 2 && nextSame && c != "~" {
+                        search += 1
                         continue
                     }
                     if c == "_", after < chars.count, chars[after].isLetter || chars[after].isNumber {
@@ -679,6 +714,7 @@ enum Markdown {
                     index = after
                     switch (c, width) {
                     case ("~", _): return .strike(content)
+                    case (_, 3): return .emphasis([.strong(content)])
                     case (_, 2): return .strong(content)
                     default: return .emphasis(content)
                     }

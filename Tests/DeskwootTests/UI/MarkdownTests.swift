@@ -87,6 +87,25 @@ final class MarkdownTests: XCTestCase {
         XCTAssertEqual(Markdown.parseInlines("__strong__"), [.strong([.text("strong")])])
     }
 
+    func testBoldAndItalicAtOnceLeaveNoMarksBehind() {
+        XCTAssertEqual(Markdown.parseInlines("***Important:*** please restart"), [.emphasis([.strong([.text("Important:")])]), .text(" please restart")])
+        XCTAssertEqual(Markdown.parseInlines("___both___"), [.emphasis([.strong([.text("both")])])])
+        XCTAssertEqual(Markdown.parseInlines("**Note: *read this***"), [.strong([.text("Note: "), .emphasis([.text("read this")])])])
+        XCTAssertEqual(Markdown.parseInlines("*a **b***"), [.emphasis([.text("a "), .strong([.text("b")])])])
+        XCTAssertEqual(Markdown.parseInlines("*a **b** c*"), [.emphasis([.text("a "), .strong([.text("b")]), .text(" c")])])
+        // Marks that nothing closes stay text, as before.
+        XCTAssertEqual(Markdown.parseInlines("***open").plainText, "***open")
+        XCTAssertEqual(Markdown.parseInlines("2 * 3 ** 4").plainText, "2 * 3 ** 4")
+        XCTAssertEqual(Markdown.parseInlines("~~gone~~~"), [.strike([.text("gone")]), .text("~")])
+    }
+
+    func testEmailAddressesCanBeTapped() {
+        XCTAssertEqual(Markdown.parseInlines("Write to kim@shop.example.com, please."), [.text("Write to "), .link(url: "mailto:kim@shop.example.com", [.text("kim@shop.example.com")]), .text(", please.")])
+        XCTAssertEqual(Markdown.parseInlines("help@example.com"), [.link(url: "mailto:help@example.com", [.text("help@example.com")])])
+        for text in ["a@b", "@kim", "kim@", "x@y.z-", "a@b..c"] { XCTAssertEqual(Markdown.parseInlines(text), [.text(text)]) }
+        XCTAssertEqual(Markdown.parseInlines("\\$5").plainText, "$5")
+    }
+
     func testLinksAndAutolinks() {
         XCTAssertEqual(Markdown.parseInlines("[Docs](https://x.io/a_(b)) now"), [.link(url: "https://x.io/a_(b)", [.text("Docs")]), .text(" now")])
         XCTAssertEqual(Markdown.parseInlines("see https://deskwoot.com/pricing."), [
